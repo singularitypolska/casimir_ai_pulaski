@@ -1,0 +1,21 @@
+{
+  "name": "casimir-ai-pulaski",
+  "version": "0.1.0",
+  "description": "Casimir AI Pułaski — Rada Pięciu council console with X Spaces audio plug-in",
+  "type": "module",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/singularitypolska/casimir_ai_pulaski.git"
+  },
+  "exports": {
+    ".": "./client/index.ts",
+    "./server": "./server/index.js",
+    "./types": "./types/index.ts"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0"
+  },
+  "keywords": ["casimir", "grok", "x-spaces", "rada5", "openrouter", "xai"],
+  "license": "MIT"
+}
